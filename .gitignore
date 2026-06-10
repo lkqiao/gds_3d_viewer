@@ -1,0 +1,8 @@
+web/node_modules/
+web/dist/
+web/public/data/*.bin
+web/public/data/labels.json
+web/public/data/manifest.json
+__pycache__/
+*.pyc
+.DS_Store
