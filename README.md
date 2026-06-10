@@ -32,7 +32,6 @@ You need these installed once on your machine:
 - **Python 3.9+** — check with `python3 --version`
 - **Node.js 18+ and npm** — check with `node --version` and `npm --version`
   (install from <https://nodejs.org> if missing)
-- **git** — to clone the repo
 
 ### Step 1 — Get the code
 
@@ -78,20 +77,11 @@ npm run dev
 This starts a local web server and **automatically opens your browser** at
 **<http://localhost:5173>**. You'll see your chip in 3D.
 
-**Leave this terminal window open** — the viewer only works while this command
-is running. If you closed the browser tab, just go to
-<http://localhost:5173> again.
-
 ### Step 5 — Stop the viewer when you're done
 
 In the terminal running `npm run dev`, press **`Ctrl + C`**. That shuts the
 server down. The chip data stays on disk, so next time you only need Step 4.
 
-> **Is the server always running?** No. It runs *only* while `npm run dev` is
-> active, and it does **not** start automatically when you boot your computer.
-> Normal use is: `npm run dev` when you want to look at a chip → `Ctrl + C`
-> when you're finished.
->
 > If you ever started it in the background and lost the terminal, you can stop
 > it by port:
 > ```bash
